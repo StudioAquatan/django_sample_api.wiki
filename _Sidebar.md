@@ -1,3 +1,3 @@
-- [Introduction](/)
-- [API Documents](API-Documents.md)
-  - [Image API](Image-API.md)
+- [Introduction]()
+- [API Documents](API-Documents)
+  - [Image API](Image-API)
